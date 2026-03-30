@@ -1,0 +1,126 @@
+# ----------------------------
+# OS / Editor
+# ----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# ----------------------------
+# Node / Frontend (if used)
+# ----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+
+# ----------------------------
+# Environment secrets
+# ----------------------------
+.env
+*.env
+*.key
+*.pem
+secrets.json
+config.json
+
+# ----------------------------
+# Media outputs / Generated files
+# ----------------------------
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.webm
+*.gif
+*.png
+*.jpg
+*.jpeg
+
+# If you generate output folders
+output/
+outputs/
+results/
+generated/
+
+# ----------------------------
+# AI / ML Models & Large Files
+# ----------------------------
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.tflite
+*.npz
+*.npy
+*.pkl
+*.joblib
+
+models/
+checkpoints/
+weights/
+dataset/
+datasets/
+data/
+
+# ----------------------------
+# Blender / 3D
+# ----------------------------
+*.blend1
+*.blend2
+*.fbm/
+*.tmp
+
+# Exported 3D assets (ignore if large)
+*.fbx
+*.obj
+*.gltf
+*.glb
+
+# ----------------------------
+# Misc
+# ----------------------------
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
