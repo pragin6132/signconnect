@@ -17,39 +17,30 @@ __pycache__/
 *.pyo
 *.pyd
 *.egg-info/
-dist/
-build/
-.eggs/
 .pytest_cache/
 .mypy_cache/
 .cache/
 
-# Virtual environments
+# ----------------------------
+# Virtual Environments
+# ----------------------------
 venv/
-.env/
 .venv/
 ENV/
 env/
 
-# Jupyter
-.ipynb_checkpoints/
-
+# ----------------------------
 # Logs
+# ----------------------------
 *.log
 
 # ----------------------------
-# Node / Frontend (if used)
+# Node
 # ----------------------------
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-dist/
-build/
 
 # ----------------------------
-# Environment secrets
+# Environment Variables
 # ----------------------------
 .env
 *.env
@@ -59,28 +50,17 @@ secrets.json
 config.json
 
 # ----------------------------
-# Media outputs / Generated files
+# Build / Output
 # ----------------------------
-*.mp4
-*.avi
-*.mov
-*.mkv
-*.wav
-*.mp3
-*.webm
-*.gif
-*.png
-*.jpg
-*.jpeg
-
-# If you generate output folders
+dist/
+build/
 output/
 outputs/
 results/
 generated/
 
 # ----------------------------
-# AI / ML Models & Large Files
+# AI / ML Models
 # ----------------------------
 *.h5
 *.hdf5
@@ -103,21 +83,19 @@ datasets/
 data/
 
 # ----------------------------
-# Blender / 3D
+# Blender / 3D Source Files
 # ----------------------------
 *.blend1
 *.blend2
 *.fbm/
 *.tmp
 
-# Exported 3D assets (ignore if large)
+# Ignore source 3D files only
 *.fbx
 *.obj
-*.gltf
-*.glb
 
 # ----------------------------
-# Misc
+# Archives
 # ----------------------------
 *.zip
 *.rar
