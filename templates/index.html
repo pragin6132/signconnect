@@ -5,10 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SignSync AI | Speech-to-Sign</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css">    <script src="https://unpkg.com/lucide@latest"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap"
         rel="stylesheet">
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <style>
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
@@ -203,13 +203,17 @@
                                 class="w-6 h-6 mb-2 group-hover:scale-110 transition-transform"></i>
                             <span id="micBtnText" class="text-xs font-bold">Start Listening</span>
                         </button>
-                        <button onclick="processManual()"
-                            class="flex flex-col items-center justify-center p-4 rounded-2xl bg-slate-900 text-white hover:bg-black transition-all shadow-lg group">
-                            <i data-lucide="play" class="w-6 h-6 mb-2 group-hover:scale-110 transition-transform"></i>
-                            <span class="text-xs font-bold">Process Text</span>
-                        </button>
-                    </div>
+                       <button onclick="processManual()"
+class="flex flex-col items-center justify-center p-4 rounded-2xl bg-black text-white hover:bg-gray-900 transition-all shadow-lg group">
 
+    <i data-lucide="play"
+    class="w-6 h-6 mb-2 text-white group-hover:scale-110 transition-transform"></i>
+
+    <span class="text-xs font-bold text-white">
+        Process Text
+    </span>
+</button>
+                    </div>
                     <div class="space-y-4">
                         <div class="relative">
                             <input id="manualText" type="text" placeholder="Type a sentence..."
