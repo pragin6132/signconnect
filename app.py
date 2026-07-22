@@ -25,31 +25,33 @@ def preprocess(text: str):
     """Splits sentence into a list of lemmatized words."""
     doc = nlp(text)
     words = []
+
     for token in doc:
         # Filter out noise
         if token.is_punct or token.is_space:
             continue
-        
+
         # Use Lemma (base form), but fallback to text if lemma is weird
-        word = token.lemma_.upper() if token.lemma_ else token.text.upper()
+        word = token.lemma_ if token.lemma_ else token.text
         words.append(word.strip())
+
     return words
 
 def find_video(word):
-    word = normalize(word)
+    word = word.strip()
+
     if not word:
         return None
 
-    # Option 1: WORD.mp4
-    p1 = os.path.join(VIDEO_DIR, f"{word}.mp4")
-    if os.path.exists(p1):
-        return f"/static/videos/{word}.mp4"
+    # Search all video files (case-insensitive)
+    for filename in os.listdir(VIDEO_DIR):
+        name, ext = os.path.splitext(filename)
 
-    # Option 2: WORD_WITH_UNDERSCORES.mp4
-    word_underscore = word.replace(' ', '_')
-    p2 = os.path.join(VIDEO_DIR, f"{word_underscore}.mp4")
-    if os.path.exists(p2):
-        return f"/static/videos/{word_underscore}.mp4"
+        if ext.lower() != ".mp4":
+            continue
+
+        if name.lower() == word.lower():
+            return f"/static/videos/{filename}"
 
     return None
 
