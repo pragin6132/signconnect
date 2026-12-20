@@ -1,5 +1,9 @@
 # 🤟 SignConnect – Speech to Sign Language Translator
 
+## 🌐 Live Demo
+
+[Open SignConnect AI](https://signconnect-ixz7.onrender.com)
+
 ## 📌 Overview
 SignConnect is an AI-based web application that converts speech or text into sign language animations. It helps bridge the communication gap between hearing individuals and deaf or mute people.
 
